@@ -1,0 +1,13 @@
+-- version.lua
+
+local M = {}
+
+-- Dummy version string (replace with actual version number when you know it)
+M.version = "15.7.1"  -- Replace with the correct version number if you have it
+
+-- Return the version string
+function M.version()
+    return M.version
+end
+
+return M
